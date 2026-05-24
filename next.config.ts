@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
+// next.config.js
+/** @type {import('next').NextConfig} */
+const NextConfig = {
+  output: 'standalone',
+  serverExternalPackages: ['sequelize', 'sqlite3'], // <-- NUEVO nombre y ubicació
 };
 
-export default nextConfig;
+export default NextConfig;
